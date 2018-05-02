@@ -48,6 +48,11 @@
 
 
 
+**+ 추후에.**
+- **zygote**
+- **aapt**
+- **SDK / NDK**
+
 ## next week plan.
 
 **코드 리뷰**
