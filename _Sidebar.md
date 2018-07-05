@@ -1,1 +1,1 @@
-ㅁㄴㄹㅇ
+Android Weekly
